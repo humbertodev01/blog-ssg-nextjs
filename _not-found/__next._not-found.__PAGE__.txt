@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[45204,["/blog-ssg-nextjs/_next/static/chunks/7c92e96509cd355e.js","/blog-ssg-nextjs/_next/static/chunks/1693ea1992177008.js"],"default"]
+3:I[22016,["/blog-ssg-nextjs/_next/static/chunks/7c92e96509cd355e.js","/blog-ssg-nextjs/_next/static/chunks/1693ea1992177008.js"],""]
+4:I[97367,["/blog-ssg-nextjs/_next/static/chunks/ff1a16fafef87110.js","/blog-ssg-nextjs/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"p1Rz3N2_Ga1-6e7kII456","rsc":["$","$1","c",{"children":[["$","$L2",null,{"pageTitle":"Página não encontrada","contentTitle":"Erro 404","content":["Não encontramos essa página, verifique o link ou volte para o início"," - ",["$","$L3",null,{"className":"text-blue-500","href":"/","children":"The Blog"}]]}],[["$","script","script-0",{"src":"/blog-ssg-nextjs/_next/static/chunks/1693ea1992177008.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
+6:null
